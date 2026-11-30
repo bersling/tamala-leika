@@ -1010,7 +1010,7 @@
  {
   "id": "greeks-gamma-delta",
   "slug": "greeks-gamma-delta",
-  "title": "\"The Greeks (delta, gamma, theta, vega, rho)\"",
+  "title": "The Greeks (delta, gamma, theta, vega, rho)",
   "kind": "knowledge",
   "level": "advanced",
   "summary": "How delta, gamma, theta, vega, and rho split an option's risk into price moves, acceleration, time decay, volatility, and interest rates on one $4 call.",
